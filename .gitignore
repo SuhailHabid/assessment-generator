@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.pytest_cache/
+
+# Environment / secrets
+.env
+
+# Database
+*.db
+
+# Frontend
+node_modules/
+dist/
+*.tsbuildinfo
+
+# IDE
+.idea/
+
+# Claude Code local settings
+.claude/

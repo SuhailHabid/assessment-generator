@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - GENERATION_MODEL=${GENERATION_MODEL:-claude-sonnet-4-6}
+      - MAX_QUESTIONS=${MAX_QUESTIONS:-20}
+    volumes:
+      - assessment-data:/data
+    restart: unless-stopped
+
+volumes:
+  assessment-data:
